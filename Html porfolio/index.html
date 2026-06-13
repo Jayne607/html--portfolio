@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jayne Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+        }
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            background:linear-gradient(135deg,#0f172a,#1e293b);
+            color:white;
+        }
+
+        .hero h1{
+            font-size:4rem;
+            font-weight:700;
+        }
+
+        .btn-custom{
+            background:#0d6efd;
+            color:white;
+            padding:12px 30px;
+        }
+
+        .section-title{
+            margin-bottom:40px;
+            text-align:center;
+            font-weight:bold;
+        }
+
+        .project-card{
+            transition:0.3s;
+        }
+
+        .project-card:hover{
+            transform:translateY(-10px);
+        }
+
+        footer{
+            background:#111827;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">My Portfolio</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <div class="container text-center">
+        <h1>Hello, I'm Blessing Jayne</h1>
+        <p class="lead">Frontend Developer | HTML | CSS | Bootstrap | JavaScript</p>
+        <a href="#projects" class="btn btn-custom mt-3">View My Work</a>
+    </div>
+</section>
+
+<!-- About -->
+<section class="py-5" id="about">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img src="./Image folder/my acct pics.png"
+                     class="img-fluid rounded">
+            </div>
+
+            <div class="col-md-6">
+                <p>
+                    I'm a professional Frontend Developer specializing in
+                    HTML, CSS, Bootstrap, and JavaScript. I create responsive,
+                    modern, and user-friendly websites.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section class="py-5 bg-light" id="projects">
+    <div class="container">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card project-card">
+                    <img src="./Image folder/pricing card list.png"
+                         class="card-img-top">
+                    <div class="card-body">
+                        <h5>Pricing Card List</h5>
+                        <p>Responsive Pricing Card List.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card project-card">
+                    <img src="./Image folder/Drum kit project.PNG"
+                         class="card-img-top">
+                    <div class="card-body">
+                        <h5>Drum kit</h5>
+                        <p>Drumming kit with sounds.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card project-card">
+                    <img src="./Image folder/weather app.PNG"
+                         class="card-img-top">
+                    <div class="card-body">
+                        <h5>Weather APP</h5>
+                        <p>Weather Application</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="py-5" id="contact">
+    <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+
+        <form>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <input type="text" class="form-control" placeholder="Name">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <input type="email" class="form-control" placeholder="Email">
+                </div>
+
+                <div class="col-12 mb-3">
+                    <textarea class="form-control" rows="5" placeholder="Message"></textarea>
+                </div>
+
+                <div class="col-12">
+                    <button class="btn btn-primary">Send Message</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>
+
+<footer>
+    © 2026 Jayne. All Rights Reserved.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
